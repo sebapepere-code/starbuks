@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Premium Experience</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" alt="Starbucks Logo">
+            </div>
+            <nav class="nav-links">
+                <a href="#hero">Inicio</a>
+                <a href="#diferenciales">Diferenciales</a>
+                <a href="#productos">Productos</a>
+                <a href="#proceso">Proceso</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-primary">Descubrir</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Hero -->
+    <section id="hero" class="hero">
+        <!-- Background Logo Silhouette -->
+        <div class="bg-logo">
+            <img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" alt="Starbucks Silhouette">
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-left">
+                <h1 class="hero-title">
+                    <span class="text-white">Mucho más que</span><br>
+                    <span class="text-green">café.</span><br>
+                    <span class="text-white">Un movimiento global.</span>
+                </h1>
+                <p class="hero-desc">
+                    Descubre la cultura del café en su máxima expresión. Una experiencia premium donde la calidad artesanal de cada grano y nuestra comunidad global se encuentran para crear momentos inolvidables.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn-primary-large">Vive la experiencia</button>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-wrapper">
+                    <div class="glow-effect"></div>
+                    <!-- Duplicate image behind for diffuse lateral reflection -->
+                    <img src="040c8b8d83f6fbd7a772f8eb67adb78a-removebg-preview.png" alt="" class="hero-cup-reflection">
+                    <img src="040c8b8d83f6fbd7a772f8eb67adb78a-removebg-preview.png" alt="Café famoso Starbucks" class="hero-cup">
+                    
+                    <!-- Floating Decorative Beans -->
+                    <div class="dec-bean dec-bg-1"><img src="a08d682c4d1e3c361ed5e7292a6a0ed5-removebg-preview.png" alt=""></div>
+                    <div class="dec-bean dec-bg-2"><img src="a08d682c4d1e3c361ed5e7292a6a0ed5-removebg-preview.png" alt=""></div>
+                    <div class="dec-bean dec-bg-3"><img src="a08d682c4d1e3c361ed5e7292a6a0ed5-removebg-preview.png" alt=""></div>
+                    <div class="dec-bean dec-bg-4"><img src="a08d682c4d1e3c361ed5e7292a6a0ed5-removebg-preview.png" alt=""></div>
+                    <div class="dec-bean dec-bg-5"><img src="a08d682c4d1e3c361ed5e7292a6a0ed5-removebg-preview.png" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Diferenciales -->
+    <section id="diferenciales" class="diferenciales">
+        <div class="diferenciales-container">
+            <h2 class="section-title text-center text-black" style="color: var(--sb-black); margin-bottom: 50px;">Nuestros diferenciales</h2>
+            <div class="cards-wrapper">
+                
+                <!-- Card 1 -->
+                <div class="premium-card">
+                    <div class="card-bg"></div>
+                    <div class="card-header">
+                        <span class="card-number">1</span>
+                        <img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" class="card-logo" alt="Starbucks Logo">
+                    </div>
+                    <div class="card-content">
+                        <h3>Granos Seleccionados</h3>
+                        <p>Café proveniente de las mejores regiones productoras del mundo.</p>
+                    </div>
+                    <div class="card-hover-icon">
+                        <i data-lucide="bean"></i>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="premium-card">
+                    <div class="card-bg"></div>
+                    <div class="card-header">
+                        <span class="card-number">2</span>
+                        <img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" class="card-logo" alt="Starbucks Logo">
+                    </div>
+                    <div class="card-content">
+                        <h3>Preparación Artesanal</h3>
+                        <p>Cada bebida es preparada con precisión y experiencia por nuestros baristas.</p>
+                    </div>
+                    <div class="card-hover-icon">
+                        <i data-lucide="coffee"></i>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="premium-card">
+                    <div class="card-bg"></div>
+                    <div class="card-header">
+                        <span class="card-number">3</span>
+                        <img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" class="card-logo" alt="Starbucks Logo">
+                    </div>
+                    <div class="card-content">
+                        <h3>Experiencia Global</h3>
+                        <p>Un espacio que conecta personas, cultura y café en todo el planeta.</p>
+                    </div>
+                    <div class="card-hover-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Productos Destacados -->
+    <section id="productos" class="interactive-products">
+        <div class="interactive-bg" id="interactive-bg"></div>
+        
+        <div class="ip-container">
+            <!-- Left side: Thumbnails Selection (Vertical) -->
+            <div class="ip-thumbnails">
+                <div class="ip-thumb active" data-index="0">
+                    <img src="040c8b8d83f6fbd7a772f8eb67adb78a-removebg-preview.png" alt="Caramel Frappuccino">
+                </div>
+                <div class="ip-thumb" data-index="1">
+                    <img src="41b3f510d86b2fd348aa71ac64f4af59-removebg-preview.png" alt="Matcha Cream">
+                </div>
+                <div class="ip-thumb" data-index="2">
+                    <img src="5905bcbacc562235740e0b8242fe532e-removebg-preview.png" alt="Java Chip">
+                </div>
+                <div class="ip-thumb" data-index="3">
+                    <img src="7fd1850e20c00d8ef133306f4f6a5491-removebg-preview.png" alt="Strawberry Acai">
+                </div>
+                <div class="ip-thumb" data-index="4">
+                    <img src="a931669295a2bad67e2da96994277940-removebg-preview.png" alt="Nitro Cold Brew">
+                </div>
+            </div>
+
+            <!-- Center: Large Product Image -->
+            <div class="ip-display">
+                <img src="040c8b8d83f6fbd7a772f8eb67adb78a-removebg-preview.png" id="ip-main-img" class="ip-main-img" alt="Starbucks Coffee">
+            </div>
+            
+            <!-- Right side: Product Information -->
+            <div class="ip-details" id="ip-details-container">
+                <span class="ip-subtitle">Recetas Exclusivas</span>
+                <h2 id="ip-title" class="ip-title">Caramel Frappuccino</h2>
+                <p id="ip-desc" class="ip-desc">Una deliciosa mezcla de espresso rico y audaz, combinada con hielo, dulzura de vainilla y coronada con un toque generoso de caramelo.</p>
+                
+                <div class="ip-features">
+                    <div class="ip-feature">
+                        <span class="feature-label">Tipo</span>
+                        <span id="ip-tipo" class="feature-value">Bebida Fría Licuada</span>
+                    </div>
+                    <div class="ip-feature">
+                        <span class="feature-label">Notas</span>
+                        <span id="ip-notas" class="feature-value">Caramelo y café tostado</span>
+                    </div>
+                    <div class="ip-feature">
+                        <span class="feature-label">Ingredientes</span>
+                        <span id="ip-ingredientes" class="feature-value">Hielo, leche, caramelo, crema batida</span>
+                    </div>
+                    <div class="ip-feature">
+                        <span class="feature-label">Intensidad</span>
+                        <span id="ip-intensidad" class="feature-value">Suave</span>
+                    </div>
+                    <div class="ip-feature">
+                        <span class="feature-label">Estilo</span>
+                        <span id="ip-estilo" class="feature-value">Indulgente</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: El Arte de la Preparación (Vertical Timeline) -->
+    <section id="proceso" class="timeline-section">
+        <div class="timeline-container">
+            <h2 class="section-title text-center text-dark-green">El Arte de la Preparación</h2>
+            <p class="timeline-hero-desc text-center">Descubre la alquimia detrás de cada taza. Un recorrido visual desde los ingredientes más finos hasta las manos expertas de nuestros baristas.</p>
+
+            <div class="timeline-track">
+                
+                <!-- Flow 1: Beans -->
+                <div class="tl-flow flow-beans"></div>
+
+                <!-- Step 1 (Left) -->
+                <div class="tl-step tl-step-left">
+                    <div class="tl-content decor-beans">
+                        <div class="tl-stamp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" alt="Stamp"></div>
+                        <div class="tl-icon"><i data-lucide="bean"></i></div>
+                        <h3>Granos de Café & Molienda</h3>
+                        <p>Los granos se muelen al instante para preservar todo su aroma, cuerpo y aceites esenciales naturales.</p>
+                    </div>
+                </div>
+
+                <!-- Flow 2: Espresso -->
+                <div class="tl-flow flow-espresso"></div>
+
+                <!-- Step 2 (Center) -->
+                <div class="tl-step tl-step-center">
+                    <div class="tl-content decor-espresso">
+                        <div class="tl-stamp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" alt="Stamp"></div>
+                        <div class="tl-icon"><i data-lucide="droplets"></i></div>
+                        <h3>Extracción del Espresso</h3>
+                        <p>Agua filtrada a temperatura precisa atraviesa el café molido, creando un shot perfecto con una crema dorada rica.</p>
+                    </div>
+                </div>
+
+                <!-- Flow 3: Milk -->
+                <div class="tl-flow flow-milk"></div>
+
+                <!-- Step 3 (Right) -->
+                <div class="tl-step tl-step-right">
+                    <div class="tl-content decor-milk">
+                        <div class="tl-stamp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" alt="Stamp"></div>
+                        <div class="tl-icon"><i data-lucide="milk"></i></div>
+                        <h3>Leche y Vaporización</h3>
+                        <p>Creamos una microespuma aterciopelada, introduciendo aire justo para alcanzar la dulzura y textura ideales.</p>
+                    </div>
+                </div>
+
+                <!-- Flow 4: Chocolate & Caramel -->
+                <div class="tl-flow flow-choco-caramel"></div>
+
+                <!-- Step 4 (Center) -->
+                <div class="tl-step tl-step-center">
+                    <div class="tl-content decor-choco">
+                        <div class="tl-stamp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" alt="Stamp"></div>
+                        <div class="tl-icon"><i data-lucide="circle-dashed"></i></div>
+                        <h3>Toques de Chocolate y Caramelo</h3>
+                        <p>Añadimos salsas artesanales ricas y profundas para crear perfiles de sabor verdaderamente indulgentes.</p>
+                    </div>
+                </div>
+
+                <!-- Flow 5: Whip / Foam -->
+                <div class="tl-flow flow-whip"></div>
+
+                <!-- Step 5 (Left) -->
+                <div class="tl-step tl-step-left">
+                    <div class="tl-content decor-whip">
+                        <div class="tl-stamp"><img src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg" alt="Stamp"></div>
+                        <div class="tl-icon"><i data-lucide="cloud"></i></div>
+                        <h3>Crema Batida y Preparación Final</h3>
+                        <p>Nuestros baristas combinan todo con maestría, coronando tu bebida con arte latte o extras de espuma suave y aterciopelada.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Simple -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Starbucks Concept. Hecho con pasión.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
